@@ -118,6 +118,42 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Sugen Health",
+      category: "ai",
+      href: "https://sugenhealth.vercel.app/",
+      dates: "2026 - Present",
+      active: true,
+      description:
+        "- Autonomous ICD-11 clinical coding with deterministic verification\n" +
+        "- 5-stage verifier for zero hallucinations, negation & family history\n" +
+        "- Google Gemini Flash-Lite cascade with 100% cited text spans",
+      technologies: [
+        "Next.js",
+        "FastAPI",
+        "Gemini",
+        "Python",
+        "TypeScript",
+        "TailwindCSS",
+        "Pydantic",
+        "Turborepo",
+        "Shadcn UI",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://sugenhealth.vercel.app/",
+          icon: <Icons.globe className="size-4" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/Callme-VR/sugen.health",
+          icon: <Icons.github className="size-4" />,
+        },
+      ],
+      image: "/sugenhealth.png",
+      video: "",
+    },
+    {
       title: "TripMate AI",
       category: "ai",
       href: "https://travelagent-olive.vercel.app/",

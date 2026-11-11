@@ -31,6 +31,8 @@ import {
   siShadcnui,
   siMdx,
   siDrizzle,
+  siGooglegemini,
+  siTurborepo,
 } from "simple-icons";
 
 interface TechIconProps extends React.SVGProps<SVGSVGElement> {
@@ -83,6 +85,10 @@ const simpleIconsMap: Record<string, typeof siTypescript> = {
   shadcn: siShadcnui,
   mdx: siMdx,
   drizzle: siDrizzle,
+  gemini: siGooglegemini,
+  "google gemini": siGooglegemini,
+  turborepo: siTurborepo,
+  turbo: siTurborepo,
 };
 
 export function TechIcon({ name, className, ...props }: TechIconProps) {
