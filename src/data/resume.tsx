@@ -118,6 +118,40 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "Cloud Native",
+      category: "ai",
+      href: "https://github.com/Callme-VR/Cloud_native",
+      dates: "2026 - Present",
+      active: true,
+      description:
+        "- Autonomous ReAct coding agent harness orchestrating Docker sandboxes\n" +
+        "- Sub-second (<800ms) isolated containers with strict cgroup guardrails\n" +
+        "- Neon PostgreSQL, S3 patch archiving & live WebSocket telemetry UI",
+      technologies: [
+        "Next.js",
+        "FastAPI",
+        "Docker",
+        "Gemini",
+        "Neon",
+        "PostgreSQL",
+        "SQLAlchemy",
+        "WebSockets",
+        "Python",
+        "TypeScript",
+        "TailwindCSS",
+        "Shadcn UI",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/Callme-VR/Cloud_native",
+          icon: <Icons.github className="size-4" />,
+        },
+      ],
+      image: "/cloudnative.png",
+      video: "",
+    },
+    {
       title: "Sugen Health",
       category: "ai",
       href: "https://sugenhealth.vercel.app/",
@@ -257,6 +291,44 @@ export const DATA = {
       ],
       image: "",
       video: "https://cdn.llm.report/openai-demo.mp4",
+    },
+    {
+      title: "Realdense",
+      category: "web",
+      href: "https://realdense.vercel.app/",
+      dates: "2026 - Present",
+      active: true,
+      description:
+        "- Hair restoration clinic platform with procedure showcase & cost guides\n" +
+        "- Consultation capture via inquiry forms & Realdense Assistant chatbot\n" +
+        "- Express 5 + Zod API syncing patient leads directly to Google Sheets",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "TailwindCSS",
+        "Express",
+        "Bun",
+        "Turborepo",
+        "Zod",
+        "Google Sheets",
+        "Motion",
+        "Vercel",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://realdense.vercel.app/",
+          icon: <Icons.globe className="size-4" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/Callme-VR/realdense",
+          icon: <Icons.github className="size-4" />,
+        },
+      ],
+      image: "/realdense.jpg",
+      video: "",
     },
     {
       title: "PORTUI",

@@ -33,6 +33,13 @@ import {
   siDrizzle,
   siGooglegemini,
   siTurborepo,
+  siExpress,
+  siBun,
+  siZod,
+  siGooglesheets,
+  siFramer,
+  siNeon,
+  siSqlalchemy,
 } from "simple-icons";
 
 interface TechIconProps extends React.SVGProps<SVGSVGElement> {
@@ -89,6 +96,15 @@ const simpleIconsMap: Record<string, typeof siTypescript> = {
   "google gemini": siGooglegemini,
   turborepo: siTurborepo,
   turbo: siTurborepo,
+  express: siExpress,
+  "express.js": siExpress,
+  bun: siBun,
+  zod: siZod,
+  "google sheets": siGooglesheets,
+  motion: siFramer,
+  "framer motion": siFramer,
+  neon: siNeon,
+  sqlalchemy: siSqlalchemy,
 };
 
 export function TechIcon({ name, className, ...props }: TechIconProps) {
@@ -99,6 +115,7 @@ export function TechIcon({ name, className, ...props }: TechIconProps) {
   if (simpleIcon) {
     const isMonochrome =
       simpleIcon.hex === "000000" ||
+      simpleIcon.hex === "0A0A0A" ||
       simpleIcon.hex === "18181B" ||
       simpleIcon.hex === "1B1F23";
 
